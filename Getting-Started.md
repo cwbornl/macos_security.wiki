@@ -18,8 +18,10 @@ Currently, this extension only adds an additional script to the scripts folder i
 
 ### Generate a Baseline
 
-Follow the directions for generating a baseline from the main macOS Security Page: https://github.com/usnistgov/macos_security/wiki/Generate-a-Baseline
+1. Follow the directions for generating a baseline from the main macOS Security Page:
+https://github.com/usnistgov/macos_security/wiki/Generate-a-Baseline
 This will create the baseline file in the build->baselines folder
-Then follow the directions for generating guidance for your baseline: https://github.com/usnistgov/macos_security/wiki/Generate-Guidance
+2. Follow the directions for generating guidance for your baseline: 
+https://github.com/usnistgov/macos_security/wiki/Generate-Guidance
 
 With a baseline and guidance created, you can now begin to create the exemptions.
