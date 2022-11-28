@@ -13,3 +13,5 @@ Currently, this extension only adds an additional script to the scripts folder i
 + pip3 install -r requirements.txt --user
 
 + bundle install --binstubs --path mscp_gems
+
+**As emphasized in the main project, it's important to work from one of the OS specific branches.**
